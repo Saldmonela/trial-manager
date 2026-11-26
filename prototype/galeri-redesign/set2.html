@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trial Manager · Galeri Set 2: 6 Layout Baru (G–L) × 8 Tema Light Mode Baru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Public+Sans:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.42.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="set2.css">
+</head>
+<body>
+<header class="pg">
+  <div class="pg-top">
+    <h1>Trial Manager Set 2: 6 kerangka baru (G–L) &amp; 8 tema baru</h1>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="set-link" href="evolusi.html">Evolusi Asli (E1–E4)</a>
+      <a class="set-link" href="index.html">← Lihat Set 1 (Layout A–F)</a>
+    </div>
+  </div>
+  <p>Enam kerangka ini benar-benar berbeda cara pakainya dari Set 1 — termasuk <b>ubin mini 2 kolom (6 Family sekaligus di 1 layar HP)</b>, <b>grup status otomatis tanpa perlu klik filter</b>, <b>gaya Android Material 3</b>, <b>detail via Bottom Sheet agar daftar selalu ringkas</b>, dan <b>baris salin cepat 1 ketukan</b>.</p>
+  <p>Seluruh 8 tema baru diambil langsung dari file <b>DESIGN.md</b> produk nyata (<code>Apple Notes</code>, <code>Gmail</code>, <code>Slack</code>, <code>Starbucks</code>, <code>Airbnb</code>, <code>Cal.com</code>, <code>Evernote</code>, <code>Charles Schwab</code>), 100% <b>Light Mode</b> &amp; <b>Bahasa Indonesia</b>, lolos kontras WCAG 2.1 AA.</p>
+</header>
+
+<div class="bar">
+  <div class="bar-in">
+    <label>Tema semua layout
+      <select id="allTheme"><option value="">Bawaan tiap layout</option></select>
+    </label>
+    <span class="vps" id="vp" role="group" aria-label="Ukuran layar">
+      <button type="button" data-vp="hp" aria-pressed="true">HP (390px)</button>
+      <button type="button" data-vp="desktop" aria-pressed="false">Desktop</button>
+    </span>
+    <span class="vps" id="pgSwitch" role="group" aria-label="Halaman semua layout">
+      <button type="button" data-page="families" aria-pressed="true">Families</button>
+      <button type="button" data-page="cockpit" aria-pressed="false">Cockpit</button>
+      <button type="button" data-page="storage" aria-pressed="false">Storage</button>
+    </span>
+    <label><input type="checkbox" class="g" id="full"> Panjang penuh</label>
+    <label><input type="checkbox" class="g" id="emp"> Keadaan kosong</label>
+    <nav class="jump" aria-label="Loncat ke layout">
+      <a href="#layout-G" title="G · Kartu Dompet + Laci Bawah">G</a>
+      <a href="#layout-H" title="H · Pita Cari + Grup Otomatis">H</a>
+      <a href="#layout-I" title="I · Material Tonal Android">I</a>
+      <a href="#layout-J" title="J · Catatan Grup Lipat">J</a>
+      <a href="#layout-K" title="K · Ubin Mini 2-Kolom HP">K</a>
+      <a href="#layout-L" title="L · Baris Salin Cepat 1-Ketuk">L</a>
+    </nav>
+  </div>
+</div>
+
+<main class="gal" id="gal" data-vp="hp"></main>
+
+<footer class="foot">
+  Prototype eksplorasi Set 2 (<b>OQ-01</b>). Ketuk kartu/ubin pada Layout <b>G, K, atau L</b> untuk melihat <b>Bottom Sheet Detail Lengkap</b> (email, sandi, Drive, member &amp; cooldown). Ketuk judul grup pada Layout <b>J</b> untuk melipat/membuka grup.
+</footer>
+
+<script src="data.js"></script>
+<script src="set2-data.js"></script>
+<script src="set2-app.js"></script>
+</body>
+</html>

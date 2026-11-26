@@ -37,3 +37,24 @@ supabase/.temp/
 # Planning docs (optional — remove these lines if you want them in repo)
 INTEGRATION_PLAN_*.md
 prd_*.md
+# --- Auto-added safety rules ---
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+~$*
+Thumbs.db
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.next/
+.nuxt/
+.turbo/
+.vercel/
+.gradle/
+.dart_tool/
+.expo/
+target/
+.office/

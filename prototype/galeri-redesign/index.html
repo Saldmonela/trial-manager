@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trial Manager · Galeri 6 Layout × 8 Tema Light Mode (DESIGN.md Nyata)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Public+Sans:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.42.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="pg">
+  <div class="pg-top">
+    <h1>Trial Manager: 6 kerangka layout, 8 tema Light Mode</h1>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="set-link" href="evolusi.html">Evolusi Asli (E1–E4)</a>
+      <a class="set-link" href="set2.html">Lihat Set 2 (Layout G–L) →</a>
+    </div>
+  </div>
+  <p>Setiap layout menyusun ulang cara kerja halaman (navigasi, informasi pembuka, kepadatan daftar, dan letak aksi) untuk <b>Bahasa Indonesia</b> dan <b>Light Mode</b> tanpa <i>TutorialModal</i>. Kedelapan tema mengambil token warna, tipografi, dan bentuk asli dari file <b>DESIGN.md</b> produk nyata (<code>meliwat/awesome-ios-design-md</code> &amp; <code>VoltAgent/awesome-design-md</code>), sudah dicek lolos kontras WCAG 2.1 AA.</p>
+  <p>Di dalam tiap bingkai lo bisa langsung klik tab <b>Families · Cockpit · Storage</b>, ketuk Family untuk buka member &amp; status cooldown, klik <b>Salin</b>, saring daftar, dan buka <b>Urut &amp; Aksi</b> (Bottom Sheet di HP).</p>
+</header>
+
+<div class="bar">
+  <div class="bar-in">
+    <label>Tema semua layout
+      <select id="allTheme"><option value="">Bawaan tiap layout</option></select>
+    </label>
+    <span class="vps" id="vp" role="group" aria-label="Ukuran layar">
+      <button type="button" data-vp="hp" aria-pressed="true">HP (390px)</button>
+      <button type="button" data-vp="desktop" aria-pressed="false">Desktop</button>
+    </span>
+    <span class="vps" id="pgSwitch" role="group" aria-label="Halaman semua layout">
+      <button type="button" data-page="families" aria-pressed="true">Families</button>
+      <button type="button" data-page="cockpit" aria-pressed="false">Cockpit</button>
+      <button type="button" data-page="storage" aria-pressed="false">Storage</button>
+    </span>
+    <label><input type="checkbox" class="g" id="full"> Panjang penuh</label>
+    <label><input type="checkbox" class="g" id="emp"> Keadaan kosong</label>
+    <nav class="jump" aria-label="Loncat ke layout">
+      <a href="#layout-A" title="A · Daftar ringkas">A</a>
+      <a href="#layout-B" title="B · Tumpuk kartu">B</a>
+      <a href="#layout-C" title="C · Pita atas berwarna">C</a>
+      <a href="#layout-D" title="D · Triage prioritas">D</a>
+      <a href="#layout-E" title="E · Panel kerja tab atas">E</a>
+      <a href="#layout-F" title="F · Direktori cloud">F</a>
+    </nav>
+  </div>
+</div>
+
+<main class="gal" id="gal" data-vp="hp"></main>
+
+<footer class="foot">
+  Prototype statis eksplorasi <b>OQ-01</b> (PRD <code>docs/prd/prd-redesign-ui-mobile.md</code>). Semua angka mencerminkan kondisi layar saat ini (11 Family, 29/55 slot tersedia, 17 akun Cockpit, 1 konflik ganda, 60,1 TB pool Drive). Setelah lo memilih kombinasi <b>Layout + Tema</b>, arah tersebut dikunci ke <code>DESIGN.md</code> sebelum migrasi React + Tailwind v4.
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trial Manager · Evolusi Desain Asli Repo (Editorial Cream, Stone &amp; Gold)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.42.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="evolusi.css">
+</head>
+<body>
+<header class="pg">
+  <div class="pg-top">
+    <h1>Evolusi Desain Asli Trial Manager (Light &amp; Dark Mode)</h1>
+    <div class="pg-links">
+      <a class="set-link" href="index.html">Set 1 (A–F)</a>
+      <a class="set-link" href="set2.html">Set 2 (G–L)</a>
+    </div>
+  </div>
+  <p>Keempat arah ini mempertahankan <b>DNA visual asli repo live</b> — baik versi <b>Dark Mode Obsidian</b> (<code>#0C0A09</code> / <code>#1C1917</code> + Champagne Gold <code>#D4C5A9</code> + Emerald) maupun <b>Light Mode Krem Kertas</b> (<code>#F5F2EB</code> + Stone <code>#1C1917</code> + Gold <code>#7A6034</code> + Olive + Wine) dengan tipografi <b>Playfair Display + DM Sans</b>, monogram kotak, 5 bilah kapasitas, dan garis editorial tajam.</p>
+  <p>Pakai tombol <b>Gelap / Terang</b> di bawah untuk membandingkan langsung seluruh layout (atau ubah per-layout secara terpisah). Seluruh 6 nuansa (3 Gelap + 3 Terang) sudah terverifikasi kontras WCAG 2.1 AA.</p>
+</header>
+
+<div class="bar">
+  <div class="bar-in">
+    <span class="vps" id="modeSwitch" role="group" aria-label="Mode warna">
+      <button type="button" data-mode="dark" aria-pressed="true"><i class="ti ti-moon"></i> Gelap</button>
+      <button type="button" data-mode="light" aria-pressed="false"><i class="ti ti-sun"></i> Terang</button>
+    </span>
+    <label>Nuansa palet
+      <select id="allFinish"></select>
+    </label>
+    <span class="vps" id="vp" role="group" aria-label="Ukuran layar">
+      <button type="button" data-vp="hp" aria-pressed="true">HP (390px)</button>
+      <button type="button" data-vp="desktop" aria-pressed="false">Desktop</button>
+    </span>
+    <span class="vps" id="pgSwitch" role="group" aria-label="Halaman semua layout">
+      <button type="button" data-page="families" aria-pressed="true">Families</button>
+      <button type="button" data-page="cockpit" aria-pressed="false">Cockpit</button>
+      <button type="button" data-page="storage" aria-pressed="false">Storage</button>
+    </span>
+    <label><input type="checkbox" class="g" id="full"> Panjang penuh</label>
+    <label><input type="checkbox" class="g" id="emp"> Keadaan kosong</label>
+    <nav class="jump" aria-label="Loncat ke evolusi">
+      <a href="#evo-E1" title="E1 · Editorial Ringkas (Refined Original)">E1</a>
+      <a href="#evo-E2" title="E2 · Buku Besar Tajam (Archival Ledger)">E2</a>
+      <a href="#evo-E3" title="E3 · Ubin Arsip 2-Kolom (6 Family di 1 Layar HP)">E3</a>
+      <a href="#evo-E4" title="E4 · Pita Triage Stone + 1-Ketuk Salin">E4</a>
+    </nav>
+  </div>
+</div>
+
+<main class="gal" id="gal" data-vp="hp"></main>
+
+<footer class="foot">
+  Eksplorasi <b>OQ-01</b> berbasis identitas asli <code>src/index.css</code> &amp; <code>trial-manager.vercel.app</code>. Ketuk kartu/baris/ubin untuk membuka detail, coba salin email &amp; sandi, atau beralih ke <b>Cockpit</b> dan <b>Storage</b> di mode HP maupun Desktop.
+</footer>
+
+<script src="data.js"></script>
+<script src="set2-data.js"></script>
+<script src="evolusi-app.js"></script>
+</body>
+</html>
